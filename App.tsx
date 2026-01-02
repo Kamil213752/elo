@@ -545,10 +545,7 @@ const App: React.FC = () => {
       </main>
 
       {/* Input Area */}
-      <div 
-        className="w-full bg-black pt-2 px-4 sticky bottom-0 z-30"
-        style={{ paddingBottom: 'calc(env(safe-area-inset-bottom) + 1rem)' }}
-      >
+      <div className="w-full bg-black pb-8 pt-2 px-4 sticky bottom-0 z-30">
         
         {attachments.length > 0 && (
           <div className="flex gap-3 mb-2 px-2 max-w-3xl mx-auto">
@@ -571,7 +568,7 @@ const App: React.FC = () => {
 
         {/* Attachment Menu Popover */}
         {showAttachMenu && (
-             <div className="absolute bottom-24 left-4 bg-[#1C1C1E]/90 backdrop-blur-xl rounded-2xl shadow-2xl border border-white/10 overflow-hidden animate-slide-up flex flex-col w-64 z-50 transform origin-bottom-left transition-all">
+             <div className="absolute bottom-20 left-4 bg-[#1C1C1E]/90 backdrop-blur-xl rounded-2xl shadow-2xl border border-white/10 overflow-hidden animate-slide-up flex flex-col w-64 z-50 transform origin-bottom-left transition-all">
                 <button onClick={() => triggerInput(cameraInputRef)} className="w-full text-left p-4 hover:bg-white/10 flex items-center gap-4 transition-colors border-b border-white/5 group">
                     <div className="p-2.5 rounded-full bg-blue-500/10 text-blue-400 group-hover:bg-blue-500 group-hover:text-white transition-all">
                         {ICONS.camera}

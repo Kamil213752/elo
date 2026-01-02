@@ -1,5 +1,5 @@
 {
-  "name": "Copy of Gemini Studio iOS",
+  "name": "Gemini Studio iOS",
   "description": "A high-fidelity mobile port of AI Studio with an iOS 18 design language.",
   "requestFramePermissions": [
     "camera",
